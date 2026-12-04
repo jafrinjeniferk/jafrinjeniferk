@@ -1,50 +1,62 @@
 # 👋 Hi, I'm Jafrin Jenifer K!
 
-### 💻 Information Technology Student | Full-Stack Developer | Tech Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Information+Technology+Student;Full-Stack+Web+Developer;AI+%26+Data+Analytics+Enthusiast;Building+Ideas+Into+Reality" alt="Typing SVG" />
+</p>
 
-Welcome to my GitHub profile! I'm passionate about developing interactive web applications, exploring emerging technologies, and building solutions to real-world problems.
+<p align="center">
+  <em>Passionate about technology, development, and solving real-world problems.</em>
+</p>
 
 ---
 
-## 🚀 About Me
+## 🌌 About Me
 
 - 🎓 Information Technology Student
 - 💻 Interested in Full-Stack Web Development
-- 🤖 Exploring Artificial Intelligence and Data Science
+- 🤖 Exploring Artificial Intelligence and Data Analytics
 - 🧩 Practising problem-solving with Java and LeetCode
-- 🌱 Always learning and building new projects
+- 🌱 Always learning, experimenting, and building new projects
+- 🚀 Turning ideas into practical digital solutions
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
-**Programming Languages**
+### 💻 Programming Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
 
-**Web Development**
+### 🌐 Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+</p>
 
-**Database & Tools**
+### 🗄️ Database & Tools
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Featured Projects
 
-### 🌱 Eco-Share – Community Tool & Appliance Sharing Platform
+### 🌱 Eco-Share — Community Tool & Appliance Sharing Platform
 
 A community-based platform that enables people to lend, borrow, and share household tools and appliances, encouraging resource sharing and sustainable living.
 
@@ -54,40 +66,58 @@ A community-based platform that enables people to lend, borrow, and share househ
 - Communicate through an integrated chat feature.
 - Share feedback through ratings.
 
-**Tech:** PHP, MySQL, HTML, CSS, JavaScript
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
 
-🔗 [Live Demo](https://eco-share-rvcn.onrender.com/) | [Source Code](https://github.com/jafrinjeniferk/Eco-Share)
+<p>
+  <a href="https://eco-share-rvcn.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/jafrinjeniferk/Eco-Share">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-### 🔎 LostLink – Lost and Found Management System
+### 🔎 LostLink — Lost and Found Management System
 
 A full-stack application designed to simplify reporting, searching, and claiming lost and found items.
 
 - User authentication and item reporting.
 - Browse and search reported lost and found items.
-- Manage claims with admin approval and verification.
+- Claim management with admin approval and verification.
 
-**Tech:** React.js, Node.js, Express.js, MySQL
+**Technologies:** React.js, Node.js, Express.js, MySQL
 
-🔗 [Live Demo](https://lost-link-lyart.vercel.app/) | [Source Code](https://github.com/jafrinjeniferk/LostLink)
+<p>
+  <a href="https://lost-link-lyart.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/jafrinjeniferk/LostLink">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ### ⚡ Phoenix Protocol
 
-An interactive web application designed to provide a structured and engaging user experience through a responsive interface and intuitive navigation.
+An interactive web application focused on delivering an engaging and responsive user experience.
 
-- Interactive interface with user-friendly navigation.
-- Responsive design for different screen sizes.
-- Organized content presentation and user interactions.
-- Focus on usability and a smooth browsing experience.
+- Interactive interface and intuitive navigation.
+- Responsive layouts for different screen sizes.
+- Organized content presentation.
+- Designed to provide a smooth and accessible browsing experience.
 
-🔗 [Live Demo](https://phoenix-protocol-eta.vercel.app/)
+<p>
+  <a href="https://phoenix-protocol-eta.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-00C853?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+</p>
 
-### 💳 DisputeDNA – Payment Dispute Analysis System
+### 💳 DisputeDNA — Payment Dispute Analysis System
 
 A platform for managing payment disputes through centralized tracking, evidence management, analytics, and risk analysis.
 
-**Tech:** React.js, Python, MySQL
+**Technologies:** React.js, Python, MySQL
 
-### 💧 AquaShield – Textile Wastewater Treatment System
+### 💧 AquaShield — Textile Wastewater Treatment System
 
 A project focused on removing impurities and dyes from wastewater generated by textile industries, supporting improved wastewater treatment and reuse.
 
@@ -95,19 +125,44 @@ A project focused on removing impurities and dyes from wastewater generated by t
 
 ## 💼 Internship Experience
 
-- **CodSoft** – Python Programming
-- **iStudio Technologies** – Website Design & Development
-- **Codec Technologies** – Artificial Intelligence
-- **Datheon** – Full-Stack Web Development
-- **ApnoAI** – Data Analytics
+| Organization | Internship Domain |
+|---|---|
+| CodSoft | Python Programming |
+| iStudio Technologies | Website Design & Development |
+| Codec Technologies | Artificial Intelligence |
+| Datheon | Full-Stack Web Development |
+| ApnoAI | Data Analytics |
+
+---
+
+## 🧠 Currently Exploring
+
+- Full-Stack Application Development
+- Artificial Intelligence and Data Analytics
+- Database Management
+- Problem-Solving and Data Structures
+- Building interactive web experiences
 
 ---
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jafrinjeniferk/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/jafrinjeniferk)
+<p align="center">
+  <a href="https://www.linkedin.com/in/jafrinjeniferk/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/jafrinjeniferk">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-⭐ **Thanks for visiting my profile! Feel free to explore my repositories and connect with me.**
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:00C9FF&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  ⭐ <strong>Thanks for visiting my profile!</strong><br/>
+  Feel free to explore my repositories and connect with me.
+</p>
