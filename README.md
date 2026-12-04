@@ -1,106 +1,146 @@
-# 👋 Hey, I'm Jafrin Jenifer K!
+# 👋 JAFRIN JENIFER K
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=800&lines=Information+Technology+Student;Full-Stack+Web+Developer;AI+%26+Data+Analytics+Enthusiast;Turning+Ideas+Into+Reality+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=26\&duration=2500\&pause=900\&color=00E5FF\&center=true\&vCenter=true\&width=800\&lines=Information+Technology+Student;Full-Stack+Web+Developer;AI+%26+Data+Analytics+Enthusiast;Turning+Ideas+Into+Reality+%F0%9F%9A%80)" alt="Animated introduction" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6A00F5,100:00E5FF&height=220&section=header&text=JAFRIN%20JENIFER%20K&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%" />
+</p>
 
-\<p align="center">
-&#x20; \<strong>Building • Learning • Creating • Innovating\</strong>
-\</p>
+<h2 align="center">INFORMATION TECHNOLOGY STUDENT | FULL-STACK DEVELOPER</h2>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/jafrinjeniferk/](https://www.linkedin.com/in/jafrinjeniferk/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-8A2BE2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
-&#x20; \<a href="[https://github.com/jafrinjeniferk](https://github.com/jafrinjeniferk)">\<img src="[https://img.shields.io/badge/GitHub-Follow-00E5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-Follow-00E5FF?style=for-the-badge\&logo=github\&logoColor=black)" />\</a>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Full-Stack+Web+Developer;AI+%26+Data+Analytics+Enthusiast;Building+Ideas+Into+Reality" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jafrinjeniferk/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/jafrinjeniferk">
+    <img src="https://img.shields.io/badge/GitHub-Follow-00E5FF?style=for-the-badge&logo=github&logoColor=black" />
+  </a>
+</p>
 
 ---
 
 ## 🌌 ABOUT ME
 
-🎓 Information Technology Student
-💻 Interested in Full-Stack Web Development
-🤖 Exploring Artificial Intelligence and Data Analytics
-🧩 Practising problem-solving with Java and LeetCode
-🚀 Passionate about building practical solutions to real-world problems.
+- 🎓 Information Technology Student
+- 💻 Interested in Full-Stack Web Development
+- 🤖 Exploring Artificial Intelligence and Data Analytics
+- 🧩 Practising problem-solving with Java and LeetCode
+- 🌱 Always learning and building new projects
+- 🚀 Turning ideas into practical digital solutions
 
 ---
 
 ## ⚡ TECH ARSENAL
 
-**Languages**
+### 💻 Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,php,js" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,php,js](https://skillicons.dev/icons?i=java,python,php,js)" />
-\</p>
+### 🌐 Web Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express" />
+</p>
 
-**Frontend & Backend**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express](https://skillicons.dev/icons?i=html,css,react,nodejs,express)" />
-\</p>
-
-**Database & Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode)" />
-\</p>
+### 🗄️ Database & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode" />
+</p>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>🌱 Eco-Share\</h3>
-&#x20;     \<p>A community platform for lending, borrowing, and sharing household tools and appliances.\</p>
-&#x20;     \<p>\<strong>Tech:\</strong> PHP · MySQL · HTML · CSS · JavaScript\</p>
-&#x20;     \<a href="[https://eco-share-rvcn.onrender.com/](https://eco-share-rvcn.onrender.com/)">🔗 Live Demo\</a> ·
-&#x20;     \<a href="[https://github.com/jafrinjeniferk/Eco-Share](https://github.com/jafrinjeniferk/Eco-Share)">💻 Source Code\</a>
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>🔎 LostLink\</h3>
-&#x20;     \<p>A full-stack lost and found platform with item reporting, searching, claims, and admin verification.\</p>
-&#x20;     \<p>\<strong>Tech:\</strong> React · Node.js · Express · MySQL\</p>
-&#x20;     \<a href="[https://lost-link-lyart.vercel.app/](https://lost-link-lyart.vercel.app/)">🔗 Live Demo\</a> ·
-&#x20;     \<a href="[https://github.com/jafrinjeniferk/LostLink](https://github.com/jafrinjeniferk/LostLink)">💻 Source Code\</a>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>⚡ Phoenix Protocol\</h3>
-&#x20;     \<p>An interactive web application designed around a responsive and engaging user experience.\</p>
-&#x20;     \<a href="[https://phoenix-protocol-eta.vercel.app/](https://phoenix-protocol-eta.vercel.app/)">🔗 Live Demo\</a>
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>💳 DisputeDNA\</h3>
-&#x20;     \<p>A payment dispute analysis platform for dispute tracking, evidence management, analytics, and risk analysis.\</p>
-&#x20;     \<p>\<strong>Tech:\</strong> React · Python · MySQL\</p>
-&#x20;   \</td>
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>💧 AquaShield\</h3>
-&#x20;     \<p>A project focused on removing impurities and dyes from wastewater generated by textile industries.\</p>
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3>🌾 Agriculture Management System\</h3>
-&#x20;     \<p>A concept focused on crop lifecycle management, farmer records, smart recommendations, and market insights.\</p>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 Eco-Share
+
+Community platform for lending, borrowing, and sharing household tools and appliances.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+
+<a href="https://eco-share-rvcn.onrender.com/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/jafrinjeniferk/Eco-Share">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 LostLink
+
+Full-stack lost and found platform with item reporting, searching, claims, and admin verification.
+
+**Technologies:** React.js, Node.js, Express.js, MySQL
+
+<a href="https://lost-link-lyart.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="https://github.com/jafrinjeniferk/LostLink">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ Phoenix Protocol
+
+Interactive web application focused on an engaging and responsive user experience.
+
+<a href="https://phoenix-protocol-eta.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 DisputeDNA
+
+Payment dispute analysis platform for tracking disputes, managing evidence, analytics, and risk analysis.
+
+**Technologies:** React.js, Python, MySQL
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💧 AquaShield
+
+Project focused on removing impurities and dyes from wastewater generated by textile industries.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 Agriculture Management System
+
+Concept focused on crop lifecycle management, farmer records, smart recommendations, and market insights.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💼 INTERNSHIP EXPERIENCE
 
-| Organization         | Domain                       |
-| -------------------- | ---------------------------- |
-| CodSoft              | Python Programming           |
+| Organization | Internship Domain |
+|---|---|
+| CodSoft | Python Programming |
 | iStudio Technologies | Website Design & Development |
-| Codec Technologies   | Artificial Intelligence      |
-| Datheon              | Full-Stack Web Development   |
-| ApnoAI               | Data Analytics               |
+| Codec Technologies | Artificial Intelligence |
+| Datheon | Full-Stack Web Development |
+| ApnoAI | Data Analytics |
 
 ---
 
@@ -110,14 +150,26 @@
 - Artificial Intelligence and Data Analytics
 - Database Management
 - Data Structures and Problem-Solving
-- Building interactive web experiences
+- Building Interactive Web Experiences
 
 ---
 
-## 🌐 LET'S CONNECT
+## 🌐 CONNECT WITH ME
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/jafrinjeniferk/](https://www.linkedin.com/in/jafrinjeniferk/)">\<img src="[https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-8A2BE2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>   \<a href="mailto:">\<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s_Connect-00E5FF?style=for-the-badge&logo=gmail&logoColor=black" />\</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jafrinjeniferk/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/jafrinjeniferk">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">   \<em>Thanks for visiting my profile! Feel free to explore my repositories.\</em> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:6A00F5,100:00E5FF&height=150&section=footer" width="100%" />
+</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:8A2BE2,100:00E5FF&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:8A2BE2,100:00E5FF\&height=130\&section=footer)" /> \</p>
+<p align="center">
+  <strong>✨ Thanks for visiting my profile! ✨</strong><br/>
+  <em>Keep Learning. Keep Building. Keep Growing.</em>
+</p>
